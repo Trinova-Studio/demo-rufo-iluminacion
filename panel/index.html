@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d1c96">
+<title>Panel de Rufo Iluminación</title>
+<meta name="description" content="Pedidos, facturas, clientes, citas y web de Rufo Iluminación. Solo para el personal de la tienda.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="../fuentes/afacad.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/marca.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Ir al contenido</a>
+<header class="barra" id="barra" hidden>
+  <a class="firma" href="#hoy" translate="no">Rufo</a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="secciones">Menú</button>
+  <div class="cajon" id="secciones">
+    <nav aria-label="Secciones">
+      <a href="#hoy">Hoy</a>
+      <p>Ventas</p>
+      <a href="#pedidos">Pedidos<span id="cuantos"></span></a>
+      <a href="#facturas">Facturas</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#citas">Citas</a>
+      <p>Tienda</p>
+      <a href="#lamparas">Lámparas</a>
+      <a href="#web">Web</a>
+      <a href="#horario">Horario</a>
+      <p>Negocio</p>
+      <a href="#ventas">Resumen de ventas</a>
+      <a href="#ajustes" data-admin>Ajustes</a>
+      <a href="#historial">Historial</a>
+    </nav>
+    <a href="../index.html" target="_blank" rel="noopener">Ver la web</a>
+    <button type="button" id="salir">Salir</button>
+  </div>
+</header>
+<p class="muestra" id="muestra" hidden>Muestra: los cambios solo se guardan en este navegador.</p>
+<main id="principal" tabindex="-1"></main>
+<div class="aviso" id="aviso" hidden>
+  <p id="aviso-texto"></p>
+  <button type="button" id="deshacer">Deshacer</button>
+  <button type="button" id="cerrar" aria-label="Cerrar aviso">Cerrar</button>
+</div>
+<p class="oculto" id="voz" role="status" aria-live="polite"></p>
+<noscript>El panel necesita JavaScript para funcionar.</noscript>
+<script src="../js/api.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

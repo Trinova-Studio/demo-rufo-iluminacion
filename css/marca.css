@@ -1,0 +1,15 @@
+/* Marca Rufo: tinta de la firma, cal, albero y noche. Compartido por tienda y panel. */
+@font-face{font-family:Afacad;src:url(../fuentes/afacad.woff2) format("woff2");font-weight:100 1000;font-style:oblique -10deg 14deg;font-display:swap}
+@font-face{font-family:Merienda;src:url(../fuentes/merienda.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--tinta:#0d1c96;--tinta-2:#1b2fd0;--noche:#070b2b;--noche-2:#10163f;--cal:#fff;--cal-2:#eef0f8;--linea:#cdd2ea;--texto:#11163a;--suave:#4d5379;--albero:#f2b33d;--albero-2:#ffcf73;--bien:#0b6b45;--mal:#a81f2d;
+--letra:Afacad,"Segoe UI",sans-serif;--pluma:Merienda,"Segoe Print",cursive;--tinta-r:255px 18px 225px 18px/18px 225px 18px 255px;--curva:cubic-bezier(.23,1,.32,1);--r:4px}
+*{box-sizing:border-box}html{font:400 112.5%/1.5 var(--letra);color:var(--texto);background:var(--cal);-webkit-text-size-adjust:100%}body{margin:0}
+h1,h2,h3{font-family:var(--pluma);font-weight:700;line-height:1.16;letter-spacing:-.03em;text-wrap:balance;margin:0;color:var(--tinta)}
+html[data-contraste] :is(h1,h2,h3){font-family:var(--letra);letter-spacing:0;font-weight:760}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}img{max-width:100%;display:block}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.5em 1.3em;border:2px solid var(--albero);background:var(--albero);color:var(--noche);font-weight:700;text-decoration:none;border-radius:var(--tinta-r);cursor:pointer;transition:transform .16s var(--curva),background-color .16s}
+.boton:active{transform:scale(.97)}.boton.hueco{background:transparent;border-color:currentColor;color:inherit}
+@media(hover:hover) and (pointer:fine){.boton:hover{background:var(--albero-2)}.boton.hueco:hover{background:rgb(255 255 255/.1)}}
+:focus-visible{outline:3px solid var(--albero);outline-offset:3px;box-shadow:0 0 0 3px var(--noche)}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
