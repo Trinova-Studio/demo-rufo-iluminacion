@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (async () => {
   const { $, $$, el, mete, precio } = T; let P = [];
   const prods = Rufo.productos().then(p => P = p).catch(() => []);

@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Lo que se cambia en el panel, sección Web: aviso, textos, contacto y si se reciben pedidos o citas. */
 (async () => {
   const w = await Rufo.web().catch(() => null); if (!w) return;

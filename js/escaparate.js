@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Escaparate en directo. Cada luz se renderizó sola en Blender; aquí se suman en luz lineal y se revelan juntas
    (AgX, resplandor, viñeta y grano). Solo se dibuja cuando algo cambia. */
 (() => {

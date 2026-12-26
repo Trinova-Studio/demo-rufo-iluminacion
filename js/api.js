@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Datos de la tienda y del panel. Con servidor/app.py usa la API. En una web estática funciona en modo muestra,
    con js/semilla.js y localStorage. El servidor añade window.RUFO_SERVIDOR al entregar este archivo. */
 (() => {

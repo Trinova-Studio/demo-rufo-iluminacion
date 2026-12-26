@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (async () => {
   const { $, el, mete, precio, tarjeta, imagenes, es3d, TIPO } = T, id = new URLSearchParams(location.search).get('id'), d = $('#det'); let p;
   try { p = await Rufo.producto(id); if (!p) throw 0; } catch { d.replaceChildren(el('h1', {}, 'No encontramos esa lámpara'), el('p', {}, el('a', { href: 'lamparas.html' }, 'Ver todas las lámparas'))); $('.mas').hidden = true; return; }

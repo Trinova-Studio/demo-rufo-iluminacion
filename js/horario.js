@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Horario al día. Los datos vienen de Google (si está conectado) o del panel; aquí se calcula, con la hora de Sevilla, si está abierto. */
 (() => {
   const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], may = s => s[0].toUpperCase() + s.slice(1);

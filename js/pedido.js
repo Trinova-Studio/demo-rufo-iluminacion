@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (async () => {
   const { $, $$, el, lee, guarda } = T, P = await Rufo.productos().catch(() => []), f = $('#pedir'), ESTADO = { nuevo: 'recibido', presupuestado: 'con precio, a la espera de tu confirmación', confirmado: 'confirmado', preparado: 'preparado', entregado: 'entregado', cancelado: 'cancelado' };
   const pinta = () => {

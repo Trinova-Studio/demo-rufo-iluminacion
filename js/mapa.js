@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Mapa de cómo llegar. Un metro es una unidad. Al elegir un medio se dibuja el camino y el mapa se acerca. */
 (() => {
   const { $, $$ } = T, svg = $('#mapa'); if (!svg) return;

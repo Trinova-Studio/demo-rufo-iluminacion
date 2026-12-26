@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 /* Tienda Rufo. El cable azul de la firma ordena la página: las lámparas cuelgan de él. */
 :root{--m:clamp(18px,4.4vw,72px);--luz:#ffcf73}
 html[data-grande]{font-size:131.25%}

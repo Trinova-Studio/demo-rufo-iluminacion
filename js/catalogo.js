@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 (async () => {
   const { $, $$, el, tarjeta } = T, f = $('.filtros'), q = new URLSearchParams(location.search), n = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   let P; try { P = await Rufo.productos(); } catch (e) { $('.cuantas').textContent = e.message; return; }
