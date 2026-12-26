@@ -4,7 +4,7 @@
   const w = await Rufo.web().catch(() => null); if (!w) return;
   const { $, $$, el } = T, tel = 'tel:' + (/^\+/.test(w.telefono) ? '' : '+34') + w.telefono.replace(/[^\d+]/g, '');
   $$('[data-web]').forEach(n => { if (n.textContent !== w[n.dataset.web]) n.textContent = w[n.dataset.web]; });
-  $$('a[href^="tel:"]').forEach(a => { a.href = tel; a.textContent = a.textContent.replace(/954 33 20 34/, w.telefono); });
+  $$('a[href^="tel:"]').forEach(a => { a.href = tel; const n = $('[data-tel]', a) || a; n.textContent = n.textContent.replace(/954 33 20 34/, w.telefono); });
   $$('a[href^="mailto:"]').forEach(a => { a.href = 'mailto:' + w.correo; a.textContent = w.correo; });
   for (const k of ['instagram', 'facebook']) $$(`.pie a[href*="${k}.com"]`).forEach(a => { a.href = w[k]; });
   if (w.aviso) $('.cab').before(el('p', { class: 'cartel' }, w.aviso));

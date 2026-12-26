@@ -44,7 +44,7 @@ vec2 w=u-.5;x*=1.-dot(w,w)*.55;x=agx(x*e);x+=(fract(sin(dot(gl_FragCoord.xy,vec2
     };
     const paso = t => {
       const dt = Math.min(100, t - ant), k = calma.matches ? 1 : 1 - Math.exp(-dt / 140), m = quiere(); ant = t; let d = 0;
-      v = v.map((x, i) => { const y = x + (m[i] - x) * k; d = Math.max(d, Math.abs(m[i] - y) / (Math.abs(m[i]) + .02)); return y; });
+      v = v.map((x, i) => { const y = x + (m[i] - x) * k; if (y !== x) sucia = true;   /* sin movimiento llega de golpe: también hay que volver a sumar */ d = Math.max(d, Math.abs(m[i] - y) / (Math.abs(m[i]) + .02)); return y; });
       if (d < .004) v = m; else sucia = true; if (d > 0) sucia = true; mx += (tx - mx) * k; my += (ty - my) * k; const q = Math.abs(tx - mx) + Math.abs(ty - my); dibuja();
       if (d < .004 && q < 1e-5) vivo = false; else requestAnimationFrame(paso);
     };
