@@ -39,4 +39,5 @@
     const esc = await (await fetch('img/escaparate/escalas.json')).json(), movil = matchMedia('(max-width:760px)').matches;
     pide = await Escaparate(cv, movil ? 'img/escaparate/m-' : 'img/escaparate/', esc, meta);
   } catch (e) { $('.esc').classList.add('fija'); }
+  window.Intro?.lista();   // ya se puede quitar la entrada (js/intro.js)
 })();
